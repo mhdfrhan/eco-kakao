@@ -525,11 +525,12 @@ footer {
   }
 
   .navbar.scrolled {
-    width: 80%;
+    width: 88%;
   }
 }
 
-@media (max-width: 768px) {
+/* Mobile landscape / small tablet */
+@media (max-width: 900px) {
   .navbar {
     width: 92%;
     padding: 10px 20px;
