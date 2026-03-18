@@ -77,10 +77,10 @@ function initGallery() {
   // Gallery image filenames — supports any extension
   // Just add new files following the pattern galeri-N.ext
   const galleryImages = [
-    "img/galeri-1.JPG",
     "img/galeri-2.PNG",
     "img/galeri-3.JPG",
-    "img/galeri-4.png"
+    "img/galeri-4.png",
+    "img/galeri-5.jpeg",
   ];
 
   // Create original set of images
